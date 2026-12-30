@@ -26,9 +26,9 @@ I am a team leader and architect who helps organizations build big, important th
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+* [High-Shear Cranberry-Citrus-Ginger Shrub](https://eddiewelker.com/recipes/cranberry-citrus-ginger-shrub/)
 * [Bikes: Bassi Rachel](https://eddiewelker.com/blog/2026/11/28/bassi_rachel/)
 * [My Fannie Farmer Cranberry Sauce & Raw Relish Variants](https://eddiewelker.com/recipes/fannie-farmer-two-cranberry-sauces/)
-* [St. Patrick's Day Corned Beef and Cabbage](https://eddiewelker.com/recipes/st-patricks-day-corned-beef-and-cabbage/)
 
 <!-- BLOG-POST-LIST:END -->
 
