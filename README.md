@@ -26,7 +26,7 @@ I am a team leader and architect who helps organizations build big, important th
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
-* [High-Shear Cranberry-Citrus-Ginger Shrub](https://eddiewelker.com/recipes/cranberry-citrus-ginger-shrub/)
+* [Cranberry Ginger Shrub (5-Minute, No-Cook, Low-Sugar)](https://eddiewelker.com/recipes/cranberry-ginger-shrub/)
 * [Bikes: Bassi Rachel](https://eddiewelker.com/blog/2026/11/28/bassi_rachel/)
 * [My Fannie Farmer Cranberry Sauce & Raw Relish Variants](https://eddiewelker.com/recipes/fannie-farmer-two-cranberry-sauces/)
 
